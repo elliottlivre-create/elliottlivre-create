@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on custom internal tools that help small businesses go from paper to the cloud, through my own company Opelio (opelio.se)<br>👯 I'm looking to collaborate on automation, internal tools and cloud projects<br>🤝 I'm looking for help with scaling my side business while studying full time<br>🌱 I'm currently learning DevOps at Nackademin, with an upcoming internship at Svenska Spel<br>💬 Ask me about building internal tools, Python, CI/CD and running a business as a student<br>⚡ Fun fact: I'm 23 and play handball in Allsvenskan
+🔭 I'm currently working on custom internal tools that help small businesses go from paper to the cloud, through my own company Opelio (opelio.se)<br>👯 I'm looking to collaborate on automation, internal tools and cloud projects<br>🤝 I'm looking for help with scaling my side business while studying full time<br>🌱 I'm currently learning DevOps at Nackademin, with an internship at Svenska Spel<br>💬 Ask me about building internal tools, Python, CI/CD and running a business as a student<br>⚡ Fun fact: I'm 23 and play handball in Allsvenskan
 
 
 ## 🌐 Socials:
